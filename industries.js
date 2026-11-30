@@ -12,7 +12,7 @@
 window.SCM_AREAS = [
   { "id": "energy",    "name": "エネルギー",         "planned": ["都市ガス", "再生可能エネルギー"] },
   { "id": "logistics", "name": "運輸・物流",         "planned": ["空運", "鉄道", "陸運・宅配", "港湾・倉庫"] },
-  { "id": "materials", "name": "素材・化学",         "planned": ["鉄鋼", "化学", "非鉄金属", "紙・パルプ"] },
+  { "id": "materials", "name": "素材・化学",         "planned": ["化学", "非鉄金属", "紙・パルプ"] },
   { "id": "machinery", "name": "機械・重工",         "planned": ["重工・防衛", "建設機械", "工作機械・ロボット"] },
   { "id": "mobility",  "name": "自動車・モビリティ", "planned": ["自動車", "自動車部品", "二輪"] },
   { "id": "electro",   "name": "電機・半導体",       "planned": ["半導体", "電子部品"] },
@@ -44,6 +44,13 @@ window.SCM_INDEX = [
     "area": "logistics",
     "file": "data/shipping.js",
     "desc": "造船から荷主まで。船を持つ会社と動かす会社が分かれている業界"
+  },
+  {
+    "id": "steel",
+    "name": "鉄鋼",
+    "area": "materials",
+    "file": "data/steel.js",
+    "desc": "鉄鉱石・スクラップから需要家まで。高炉と電炉、加工、商社・問屋の流通"
   },
   {
     "id": "datacenter",

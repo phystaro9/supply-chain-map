@@ -55,7 +55,7 @@ SCM.views.network = (function(){
       nodes[e.id] = { e, x: A.x, y: A.y + (idx - (A.inds.length - 1) / 2) * 40, w: pillW(e.name) };
     });
     /* 描く範囲は中身に合わせて詰める（スマホでも文字が読める大きさになる） */
-    const half = A => Math.max(A.r, A.a.name.length * 15 / 2);   /* 領域名の幅も範囲に入れる */
+    const half = A => Math.max(A.r, A.a.name.length * 16 / 2);   /* 領域名の幅も範囲に入れる */
     const x0 = Math.min(...areas.map(A => A.x - half(A))) - 8, x1 = Math.max(...areas.map(A => A.x + half(A))) + 8;
     const y0 = Math.min(...areas.map(A => A.y - A.r - 26)) - 8, y1 = Math.max(...areas.map(A => A.y + A.r)) + 8;
     return { areas, nodes, empty, vbw: x1 - x0, vb: [x0, y0, x1 - x0, y1 - y0].map(v => v.toFixed(0)).join(" ") };
@@ -102,12 +102,19 @@ SCM.views.network = (function(){
     /* 線と、本数の丸は別の層に描く（丸が領域名に隠れないように、丸は名前より手前） */
     const edgeData = (g, i) => `data-i="${i}" data-a="${g.from}" data-b="${g.to}" tabindex="0" role="button" aria-label="${esc(S.indName(g.from))}から${esc(S.indName(g.to))}へ ${g.deps.length}本"`;
     /* 本数の丸は、領域名と重ならない位置（線の真ん中から順に探す）に置く */
-    const boxes = areas.map(A => ({ x0: A.x - A.a.name.length * 7.5 - 6, x1: A.x + A.a.name.length * 7.5 + 6, y0: A.y - A.r - 24, y1: A.y - A.r + 2 }));
-    const hits = (x, y) => boxes.some(b => x + 15 > b.x0 && x - 15 < b.x1 && y + 15 > b.y0 && y - 15 < b.y1);
+    const boxes = areas.map(A => ({ x0: A.x - A.a.name.length * 8 - 6, x1: A.x + A.a.name.length * 8 + 6, y0: A.y - A.r - 24, y1: A.y - A.r + 2 }));
+    /* ほかの本数の丸とも重ならないようにする */
+    const placed = [];
+    const onLabel = (x, y) => boxes.some(b => x + 15 > b.x0 && x - 15 < b.x1 && y + 15 > b.y0 && y - 15 < b.y1);
+    const gap = (x, y) => Math.min(99, ...placed.map(q => Math.hypot(q.x - x, q.y - y)));
     const geoms = gs.map(g => {
       if(!(nodes[g.from] && nodes[g.to])) return null;
-      let p;
-      for(const t of [0.5, 0.4, 0.6, 0.32, 0.68]){ p = edgeGeom(nodes[g.from], nodes[g.to], t); if(!hits(p.mx, p.my)) break; }
+      /* 名前に重ならず、ほかの丸から32以上離れた最初の位置。なければ、名前に重ならない中でいちばん離れた位置 */
+      const cands = [0.5, 0.4, 0.6, 0.32, 0.68, 0.25, 0.75].map(t => edgeGeom(nodes[g.from], nodes[g.to], t));
+      const ok = cands.filter(p => !onLabel(p.mx, p.my));
+      const pool = ok.length ? ok : cands;
+      const p = pool.find(p => gap(p.mx, p.my) >= 32) || pool.reduce((a, b) => gap(b.mx, b.my) > gap(a.mx, a.my) ? b : a);
+      placed.push({ x: p.mx, y: p.my });
       return p;
     });
     const edgeSvg = gs.map((g, i) => {

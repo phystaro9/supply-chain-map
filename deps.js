@@ -42,5 +42,15 @@ window.SCM_DEPS = [
     "from": { "ind": "power",      "stage": "construction" },
     "to":   { "ind": "datacenter", "stage": "build" },
     "what": "電気工事会社が、データセンターの受変電・配線工事も手がける"
+  },
+  {
+    "from": { "ind": "shipping", "stage": "operator" },
+    "to":   { "ind": "steel",    "stage": "material" },
+    "what": "ばら積み船が、鉄鉱石や石炭を海外から製鉄所へ運ぶ。JFEスチールは2021年7月、日本郵船・川崎汽船・商船三井と鉄鋼原料船（LNG燃料船）の長期輸送契約を結んだと発表した"
+  },
+  {
+    "from": { "ind": "steel",    "stage": "steelmaking" },
+    "to":   { "ind": "shipping", "stage": "shipbuilding" },
+    "what": "製鉄会社が、船体に使う厚板などの鋼材を供給する。日本製鉄は造船用の厚鋼板をつくり、JFEの国内出荷先のうち造船は14%（JFEグループ報告書2024）"
   }
 ];
