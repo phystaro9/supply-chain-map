@@ -24,6 +24,12 @@ window.SCM_XREF = {
    "port": "港湾・ターミナル",
    "logistics": "物流・フォワーダー"
   },
+  "steel": {
+   "material": "原料",
+   "steelmaking": "製鉄・製鋼",
+   "processing": "圧延・二次加工",
+   "distribution": "流通"
+  },
   "datacenter": {
    "power": "用地・電力",
    "build": "建設・設備工事",
@@ -388,6 +394,13 @@ window.SCM_XREF = {
      "port",
      "logistics"
     ]
+   },
+   {
+    "ind": "steel",
+    "home": "material",
+    "stages": [
+     "material"
+    ]
    }
   ],
   "mol": [
@@ -406,6 +419,13 @@ window.SCM_XREF = {
      "operator",
      "port",
      "logistics"
+    ]
+   },
+   {
+    "ind": "steel",
+    "home": "material",
+    "stages": [
+     "material"
     ]
    }
   ],
@@ -630,6 +650,13 @@ window.SCM_XREF = {
      "port",
      "logistics"
     ]
+   },
+   {
+    "ind": "steel",
+    "home": "material",
+    "stages": [
+     "material"
+    ]
    }
   ],
   "one": [
@@ -706,6 +733,209 @@ window.SCM_XREF = {
     "home": "logistics",
     "stages": [
      "logistics"
+    ]
+   }
+  ],
+  "vale": [
+   {
+    "ind": "steel",
+    "home": "material",
+    "stages": [
+     "material"
+    ]
+   }
+  ],
+  "mitsui-bussan": [
+   {
+    "ind": "steel",
+    "home": "material",
+    "stages": [
+     "material"
+    ]
+   }
+  ],
+  "itochu": [
+   {
+    "ind": "steel",
+    "home": "material",
+    "stages": [
+     "material"
+    ]
+   }
+  ],
+  "envipro": [
+   {
+    "ind": "steel",
+    "home": "material",
+    "stages": [
+     "material"
+    ]
+   }
+  ],
+  "rever": [
+   {
+    "ind": "steel",
+    "home": "material",
+    "stages": [
+     "material"
+    ]
+   }
+  ],
+  "nippon-steel": [
+   {
+    "ind": "steel",
+    "home": "steelmaking",
+    "stages": [
+     "material",
+     "steelmaking",
+     "processing",
+     "distribution"
+    ]
+   }
+  ],
+  "jfe-steel": [
+   {
+    "ind": "steel",
+    "home": "steelmaking",
+    "stages": [
+     "steelmaking",
+     "processing"
+    ]
+   }
+  ],
+  "kobelco": [
+   {
+    "ind": "steel",
+    "home": "steelmaking",
+    "stages": [
+     "steelmaking"
+    ]
+   }
+  ],
+  "tokyo-steel": [
+   {
+    "ind": "steel",
+    "home": "steelmaking",
+    "stages": [
+     "steelmaking"
+    ]
+   }
+  ],
+  "kyoei-steel": [
+   {
+    "ind": "steel",
+    "home": "steelmaking",
+    "stages": [
+     "steelmaking"
+    ]
+   }
+  ],
+  "godo-steel": [
+   {
+    "ind": "steel",
+    "home": "steelmaking",
+    "stages": [
+     "steelmaking"
+    ]
+   }
+  ],
+  "osaka-steel": [
+   {
+    "ind": "steel",
+    "home": "steelmaking",
+    "stages": [
+     "steelmaking"
+    ]
+   }
+  ],
+  "daido": [
+   {
+    "ind": "steel",
+    "home": "steelmaking",
+    "stages": [
+     "steelmaking"
+    ]
+   }
+  ],
+  "aichi-steel": [
+   {
+    "ind": "steel",
+    "home": "steelmaking",
+    "stages": [
+     "steelmaking"
+    ]
+   }
+  ],
+  "sanyo-special": [
+   {
+    "ind": "steel",
+    "home": "steelmaking",
+    "stages": [
+     "steelmaking"
+    ]
+   }
+  ],
+  "maruichi": [
+   {
+    "ind": "steel",
+    "home": "processing",
+    "stages": [
+     "processing"
+    ]
+   }
+  ],
+  "nippon-steel-trading": [
+   {
+    "ind": "steel",
+    "home": "distribution",
+    "stages": [
+     "distribution"
+    ]
+   }
+  ],
+  "jfe-shoji": [
+   {
+    "ind": "steel",
+    "home": "distribution",
+    "stages": [
+     "distribution"
+    ]
+   }
+  ],
+  "shinsho": [
+   {
+    "ind": "steel",
+    "home": "distribution",
+    "stages": [
+     "distribution"
+    ]
+   }
+  ],
+  "misi": [
+   {
+    "ind": "steel",
+    "home": "distribution",
+    "stages": [
+     "distribution"
+    ]
+   }
+  ],
+  "metal-one": [
+   {
+    "ind": "steel",
+    "home": "distribution",
+    "stages": [
+     "material",
+     "distribution"
+    ]
+   }
+  ],
+  "hanwa": [
+   {
+    "ind": "steel",
+    "home": "distribution",
+    "stages": [
+     "distribution"
     ]
    }
   ],
@@ -926,6 +1156,10 @@ window.SCM_XREF = {
   "shipping": {
    "stages": 5,
    "companies": 20
+  },
+  "steel": {
+   "stages": 4,
+   "companies": 25
   },
   "datacenter": {
    "stages": 5,

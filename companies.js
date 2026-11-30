@@ -657,5 +657,142 @@ window.SCM_COMPANIES = {
     "short": "AMEC",
     "listed": false,
     "note": "旭化成50%・三菱ケミカル50%。正式な社名と公式サイトは未確認。旭化成・三菱ケミカル・三井化学は2025年8月に西日本の設備統合のための有限責任事業組合（LLP）を設立したと報じられた。"
+  },
+  "vale": {
+    "name": "ヴァーレ（Vale）",
+    "short": "Vale",
+    "listed": false,
+    "note": "ブラジルの資源会社。日本では未上場（海外での上場状況は未確認）。三井物産が2003年に出資。公式サイトは未確認。"
+  },
+  "mitsui-bussan": {
+    "name": "三井物産",
+    "short": "三井物産",
+    "url": "https://www.mitsui.com/jp/ja/",
+    "note": "2022年9月時点で日鉄物産の第2位株主（19.93%）。その後の比率は未確認。"
+  },
+  "itochu": {
+    "name": "伊藤忠商事",
+    "short": "伊藤忠",
+    "url": "https://www.itochu.co.jp/",
+    "note": "伊藤忠丸紅鉄鋼に50%出資（丸紅と折半）。"
+  },
+  "envipro": {
+    "name": "エンビプロ・ホールディングス",
+    "short": "エンビプロ",
+    "url": "https://www.envipro.jp/",
+    "note": "上場市場は未確認。"
+  },
+  "rever": {
+    "name": "リバー",
+    "short": "リバー",
+    "listed": false,
+    "url": "https://www.re-ver.co.jp/",
+    "note": "TREホールディングスのグループ会社（2021年10月にリバーホールディングスとタケエイが経営統合し、持株会社TREホールディングスを設立）。TREホールディングスの上場市場・持株比率は未確認。"
+  },
+  "nippon-steel": {
+    "name": "日本製鉄",
+    "short": "日本製鉄",
+    "url": "https://www.nipponsteel.com/",
+    "note": "東京・名古屋・福岡・札幌の証券取引所に上場。"
+  },
+  "jfe-steel": {
+    "name": "JFEスチール",
+    "short": "JFEスチール",
+    "listed": false,
+    "url": "https://www.jfe-steel.co.jp/",
+    "note": "非上場。持株会社のJFEホールディングス（東証、5411）のグループ会社。JFEホールディングスの出資比率は未確認。"
+  },
+  "kobelco": {
+    "name": "神戸製鋼所",
+    "short": "神戸製鋼",
+    "url": "https://www.kobelco.co.jp/",
+    "note": "神戸発電所・真岡発電所を持ち、電力も事業の柱。上場市場は未確認。"
+  },
+  "tokyo-steel": {
+    "name": "東京製鐵",
+    "short": "東京製鐵",
+    "note": "東証プライム上場。公式サイトは未確認。"
+  },
+  "kyoei-steel": {
+    "name": "共英製鋼",
+    "short": "共英製鋼",
+    "url": "https://www.kyoeisteel.co.jp/",
+    "note": "東証プライム上場。1982年に旧住友金属工業と資本提携（日本製鉄の現在の出資比率は未確認）。"
+  },
+  "godo-steel": {
+    "name": "合同製鐵",
+    "short": "合同製鐵",
+    "url": "https://www.godo-steel.co.jp/",
+    "note": "上場市場・株主は未確認。"
+  },
+  "osaka-steel": {
+    "name": "大阪製鐵",
+    "short": "大阪製鐵",
+    "url": "https://www.osaka-seitetu.co.jp/",
+    "note": "東証スタンダード・福証上場。親会社は日本製鉄（2026年3月31日の大株主表で55.58%、自己株式を除く比率）。"
+  },
+  "daido": {
+    "name": "大同特殊鋼",
+    "short": "大同特殊鋼",
+    "url": "https://www.daido.co.jp/",
+    "note": "2026年5月、東北特殊鋼のTOBを発表（買付期間5月18日〜6月29日の予定。結果は未確認）。上場市場は未確認。"
+  },
+  "aichi-steel": {
+    "name": "愛知製鋼",
+    "short": "愛知製鋼",
+    "url": "https://www.aichi-steel.co.jp/",
+    "note": "上場市場・株主は未確認。"
+  },
+  "sanyo-special": {
+    "name": "山陽特殊製鋼",
+    "short": "山陽特殊鋼",
+    "listed": false,
+    "note": "日本製鉄のTOBのあと、2025年4月23日に東証プライムを上場廃止し、日本製鉄の完全子会社に。2027年4月1日に日本製鉄が吸収合併する予定（2026年5月13日発表）。公式サイトは未確認。"
+  },
+  "maruichi": {
+    "name": "丸一鋼管",
+    "short": "丸一鋼管",
+    "url": "https://www.maruichikokan.co.jp/",
+    "note": "上場市場・国内工場・仕入先は未確認。"
+  },
+  "nippon-steel-trading": {
+    "name": "日鉄物産",
+    "short": "日鉄物産",
+    "listed": false,
+    "url": "https://www.nst.nipponsteel.com/",
+    "note": "2023年4月に日本製鉄が子会社化し、非公開化（上場廃止）。日本製鉄の出資比率は80%（統合報告書2025）。残りの株主の現在の比率は未確認（2022年9月時点では三井物産が19.93%）。"
+  },
+  "jfe-shoji": {
+    "name": "JFE商事",
+    "short": "JFE商事",
+    "listed": false,
+    "url": "https://www.jfe-shoji.co.jp/",
+    "note": "JFEホールディングスの100%子会社（同社の体制図の読み取り）。非上場化の経緯は未確認。"
+  },
+  "shinsho": {
+    "name": "神鋼商事",
+    "short": "神鋼商事",
+    "url": "https://www.shinsho.co.jp/",
+    "note": "東証プライム上場。神戸製鋼グループ。神戸製鋼所の出資比率は未確認。"
+  },
+  "misi": {
+    "name": "伊藤忠丸紅鉄鋼",
+    "short": "伊藤忠丸紅鉄鋼",
+    "listed": false,
+    "url": "https://www.benichu.com/en/corporate_en/organization_en/",
+    "note": "丸紅50%・伊藤忠商事50%の合弁（英文の会社ページ、2023年4月時点）。"
+  },
+  "metal-one": {
+    "name": "メタルワン",
+    "short": "メタルワン",
+    "listed": false,
+    "url": "https://www.mtlo.co.jp/",
+    "note": "三菱商事と双日の出資で2003年に発足（出資比率は未確認）。2026年4月に子会社2社が合併し、Metal One Nexusが発足。"
+  },
+  "hanwa": {
+    "name": "阪和興業",
+    "short": "阪和興業",
+    "url": "https://www.hanwa.co.jp/",
+    "note": "東証プライム上場。"
   }
 };
